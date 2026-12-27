@@ -21,7 +21,7 @@ export interface ServiceItem {
 export const SERVICES: ServiceItem[] = [
   {
     id: "academic-writing",
-    title: "Bimbingan Penulisan Akademik",
+    title: "Ngetik-ngetik (Esai, Makalah, Laporan)",
     tagline: "Esai, makalah & laporan terstruktur",
     description:
       "Pendampingan penyusunan kerangka berpikir, alur argumen, dan penulisan ilmiah yang runtut agar tugasmu tepat sasaran sesuai rubrik dosen.",
@@ -32,7 +32,7 @@ export const SERVICES: ServiceItem[] = [
     ],
     icon: "bolt",
     whatsappPrompt:
-      "Halo Robot Ngelag! Saya mau konsultasi tentang Bimbingan Penulisan Akademik.",
+      "Halo Robot Ngelag! Saya mau konsultasi tentang Ngetik-ngetik (Esai, Makalah, Laporan).",
   },
   {
     id: "editing-proofreading",
@@ -182,18 +182,18 @@ export interface TestimonialItem {
 export const TESTIMONIALS: TestimonialItem[] = [
   {
     id: "t1",
-    name: "Aulia Rahmadhani",
-    role: "Mahasiswi Ilmu Komunikasi",
+    name: "Geston Reksi",
+    role: "Mahasiswa Teknik Informatika",
     initials: "AR",
     accentBg: "bg-sky-100",
     accentText: "text-sky-700",
     quote:
-      "Awalnya sering buntu tiap menyusun esai dan makalah. Setelah dibimbing bikin outline dan dirapikan bahasanya, alur tulisan jadi jauh lebih jelas dan nilai tugas ikut naik.",
+      "Mentok banget garap KP, untung bisa joki xixi. Aman, murah, dan terpercaya untuk penyusunan tugas proposal dan laporan. Sidangpun lancar sampai di tahap revisi juga didampingi, mantapp",
   },
   {
     id: "t2",
-    name: "Rizky Pratama",
-    role: "Mahasiswa Teknik Informatika",
+    name: "Senja Utama",
+    role: "Mahasiswa Informatika",
     initials: "RP",
     accentBg: "bg-emerald-100",
     accentText: "text-emerald-700",
@@ -202,12 +202,12 @@ export const TESTIMONIALS: TestimonialItem[] = [
   },
   {
     id: "t3",
-    name: "Clarissa Wijaya",
-    role: "Mahasiswi Manajemen Bisnis",
+    name: "Andhika Gusti",
+    role: "Mahasiswa Teknik Sipil",
     initials: "CW",
     accentBg: "bg-amber-100",
     accentText: "text-amber-700",
     quote:
-      "Sangat terbantu untuk kurasi jurnal dan perapian sitasi APA. Komunikasinya ramah, responsif lewat WhatsApp, dan proses revisinya benar-benar nyaman.",
+      "Sangat terbantu untuk pengerjaan tugas kuliah. Berhubung gaada waktu buat mengerjakan, jadi harus minta bantuan untuk dikerjakan, untungnya cepet dan mudah untuk komunikasinya.",
   },
 ];
