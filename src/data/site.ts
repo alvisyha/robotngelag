@@ -154,7 +154,7 @@ export const PRICING_TIERS: PricingTier[] = [
     id: "research-support",
     name: "Dukungan Riset & Referensi",
     priceLabel: "Mulai dari",
-    price: "Rp110 rb",
+    price: "Rp55 rb",
     period: "per topik",
     description:
       "Kurasi jurnal kredibel dan pemetaan literatur agar landasan teorimu lebih kuat.",
